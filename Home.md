@@ -10,3 +10,5 @@ However, I will try to help you with any problems if you post a comment on the v
 ***
 ### Problem: "The type 'DataRow' defined in an assembly that is not referenced..."
 [[/images/SystemDataProblems.png|Comment]]
+The build error gives a pretty good clue to the missing piece:
+[[/images/SystemDataProblems02.png|Comment]]
