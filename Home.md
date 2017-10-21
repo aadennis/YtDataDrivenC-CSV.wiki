@@ -8,7 +8,7 @@ _For anyone asking, "Why do you not just include the solution in the repo?", I C
 
 
 ***
-### Problem: "The type is 'DataRow' defined in an assembly that is not referenced..."
+### Problem: "The type 'DataRow' is defined in an assembly that is not referenced..."
 [[/images/SystemDataProblems.png|Comment]]
 
 ### Solution
